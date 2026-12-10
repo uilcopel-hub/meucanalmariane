@@ -3,80 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Smart IPTV Player</title>
-  <link rel="stylesheet" href="estilo.css">
-  <!-- Importando HLS.js para reprodução de streams .m3u8 -->
-  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <title>Minha Foto</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #111111;
+    }
+    img {
+      max-width: 90vw;
+      max-height: 90vh;
+      object-fit: contain;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    }
+  </style>
 </head>
 <body>
-
-  <!-- TELA INICIAL (Home) -->
-  <div id="home-screen" class="screen">
-    <div class="welcome-container">
-      <div class="logo-box">📺 Smart IPTV Player</div>
-      <h1>Bem-vindo ao seu Centro de Mídia</h1>
-      <p>Gerencie e assista a canais, filmes e séries diretamente das listas públicas.</p>
-      
-      <div class="home-actions">
-        <button class="btn-primary" onclick="entrarNaSecao('canais')">📺 Canais de TV</button>
-        <button class="btn-primary" onclick="entrarNaSecao('filmes')">🎬 Filmes e Séries</button>
-        <button class="btn-secondary" onclick="atualizarListasDoGithub()">🔄 Atualizar Listas do GitHub</button>
-      </div>
-
-      <!-- Caixa para Adicionar Múltiplas Listas ou Links Diretos -->
-      <div class="custom-list-box" style="margin-top: 20px; border-top: 1px solid #3f475e; padding-top: 15px; width: 100%;">
-        <p style="margin-bottom: 8px; font-size: 13px; color: #b0bacc; text-align: left;">Adicionar Listas ou Links Diretos (um por linha):</p>
-        <textarea id="input-custom-urls" rows="3" placeholder="Cole os links .m3u ou links diretos de stream aqui..." style="width: 100%; padding: 10px; background: #1a1c23; border: 1px solid #4a5568; border-radius: 6px; color: #fff; margin-bottom: 10px; resize: vertical;"></textarea>
-        
-        <div style="display: flex; gap: 10px;">
-          <button class="btn-secondary" onclick="testarMultiplasListas()" style="flex: 1;">🧪 Testar Links</button>
-          <button class="btn-primary" onclick="adicionarMultiplasListas()" style="flex: 1;">➕ Adicionar Todos</button>
-        </div>
-        <p id="test-status" style="margin-top: 8px; font-size: 12px; color: #00adb5; text-align: left;"></p>
-      </div>
-      
-      <div id="status-carregamento" class="status-msg">Carregando listas salvas...</div>
-      
-      <!-- Indicador de Versão -->
-      <div id="app-version" style="margin-top: 15px; font-size: 11px; color: #64748b;">Versão 1.2</div>
-    </div>
-  </div>
-
-  <!-- TELA DO PLAYER E LISTAGEM -->
-  <div id="player-screen" class="screen" style="display: none;">
-    <header class="top-bar">
-      <button class="btn-voltar" onclick="voltarParaHome()">⬅ Voltar ao Menu</button>
-      <h2 id="titulo-secao-atual">Canais de TV</h2>
-      <div style="display: flex; align-items: center; gap: 15px;">
-        <span id="player-version-tag" style="font-size: 11px; color: #64748b; background: #1a1c23; padding: 4px 8px; border-radius: 4px; border: 1px solid #3f475e;">v1.2</span>
-        <div class="search-box">
-          <input type="text" id="input-busca" placeholder="Pesquisar canal ou filme..." oninput="filtrarCanais()">
-        </div>
-      </div>
-    </header>
-
-    <div class="iptv-layout">
-      <aside class="sidebar">
-        <h3>Categorias</h3>
-        <ul id="categories-list"></ul>
-      </aside>
-
-      <main class="content-grid-container">
-        <div id="content-grid" class="content-grid"></div>
-      </main>
-
-      <section class="player-panel">
-        <div class="video-wrapper">
-          <video id="video-player" controls autoplay></video>
-        </div>
-        <div class="now-playing-info">
-          <h4 id="current-title">Selecione um canal ou filme</h4>
-          <span id="current-group">Categoria: --</span>
-        </div>
-      </section>
-    </div>
-  </div>
-
-  <script src="codigo.js"></script>
+  <img src="foto.jpg" alt="Minha Foto">
 </body>
 </html>
